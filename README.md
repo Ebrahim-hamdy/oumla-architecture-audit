@@ -4,7 +4,7 @@ This repository contains an independent architectural audit of the Oumla API, Op
 
 ## Repository Structure
 
-*   `FINDINGS.md`: The complete architectural review, detailing 26 actionable findings across infrastructure, security, API design, and developer experience.
+*   `FINDINGS.md`: The complete architectural review, detailing 27 actionable findings across infrastructure, security, API design, and developer experience.
 *   `src/e2e-nft-workflow.ts`: A TypeScript integration harness demonstrating enterprise-grade implementation patterns and necessary client-side mitigations for current SDK limitations.
 
 ## Infrastructure Status Note
