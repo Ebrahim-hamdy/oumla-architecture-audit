@@ -1,0 +1,19 @@
+{
+  "name": "oumla-enterprise-integration",
+  "version": "1.0.0",
+  "description": "Enterprise integration harness and architectural audit for the Oumla SDK",
+  "main": "dist/e2e-nft-workflow.js",
+  "scripts": {
+    "start": "ts-node src/e2e-nft-workflow.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@oumla/sdk": "^2.2.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.42",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
